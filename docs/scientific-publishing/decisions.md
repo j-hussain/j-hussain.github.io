@@ -22,7 +22,7 @@ The user praised the revised exposition and rotating-rulers experiment. The subs
 
 ## Established engineering direction
 
-- Integrate into the minimalist, academically oriented site inspired by Dao Ho. Keep warm paper/ink themes, typography, narrow text, purposeful outsets and restrained colour. Avoid dashboard cards, decorative gradients and control-heavy panels.
+- Integrate into the minimalist, academically oriented site of Jabir Hussain. Keep warm paper/ink themes, typography, narrow text, purposeful outsets and restrained colour. Avoid dashboard cards, decorative gradients and control-heavy panels.
 - Preserve working infrastructure. The initial audit found no operational scientific MDX pipeline despite the original assumptions; the current compiler/components were then built. That historical absence is not the current state.
 - Use React/Next.js and trusted repository MDX. Distill's older Rollup/web-component template is a layout reference, not a dependency.
 - Separate structural components, topic-specific numerical computation and pedagogical conventions. The small flat directory is intentional; the originally suggested deep folder tree is not mandatory.

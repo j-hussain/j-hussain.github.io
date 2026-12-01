@@ -1,0 +1,49 @@
+.boat {
+    transform-origin: 314px 180px;
+    animation: orbit 6s linear infinite;
+}
+
+.target {
+    animation: respawn 6s linear infinite;
+}
+
+[data-paused="true"] :is(.boat, .target) {
+    animation-play-state: paused;
+}
+
+.controls {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+}
+
+@keyframes orbit {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes respawn {
+    0%,
+    55% {
+        opacity: 0.15;
+    }
+    70%,
+    100% {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .boat {
+        transform: rotate(32deg);
+    }
+
+    .boat,
+    .target {
+        animation: none;
+    }
+
+    .controls {
+        display: none;
+    }
+}
