@@ -36,15 +36,7 @@ export default function Home() {
             <footer className="absolute inset-x-0 bottom-3 z-20 font-geistMono text-[11px] leading-4 text-[var(--muted-color)]">
                 <Container>
                     <p data-koi-avoid className="inline-block">
-                        template by{" "}
-                        <a
-                            href="https://github.com/Dao-Ho/portfolio"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="underline underline-offset-2 hover:text-foreground focus-visible:text-foreground"
-                        >
-                            Dao Ho
-                        </a>
+                        Jabir Hussain
                     </p>
                 </Container>
             </footer>

@@ -6,7 +6,7 @@
 - [Zoom In](https://distill.pub/2020/circuits/zoom-in/): concrete evidence supports distinct claims, with uncertainty and counterarguments visible. Future research articles must separate observed evidence from conjecture and teaching simulations.
 - [Communicating with Interactive Articles](https://distill.pub/2020/communicating-with-interactive-articles/): linked representations, reader prediction and reflection motivate the pilot. Interaction has to answer a question, with progressive disclosure controlling the amount visible at once.
 - [Distill template](https://github.com/distillpub/template): inspected `src/styles/styles-layout.css` and `d-article.css`. Its text/gutter/page grid, responsive asides, figure outsets and contained math overflow inform a smaller React/CSS implementation. Preserve readable measure, explicit footnote/reference links and captions. No code/runtime or legacy build dependencies imported.
-- [Dao Ho](https://www.daoho.dev/): restrained personal-site navigation and typography support retaining this checkout's existing visual vocabulary.
+- [Jabir Hussain](https://jabir.dev/): the existing site sets the visual vocabulary for navigation and typography.
 
 These are design references, not sources for new mathematical claims in the original lecture notes. The applications to noise/SVD above describe the first Week 2 experiment, not the final editorial target.
 

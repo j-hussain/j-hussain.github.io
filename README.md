@@ -1,6 +1,6 @@
 # jabir.dev
 
-Personal site and scientific notes, built with Next.js, React and trusted repository MDX. The visual identity draws on Dao Ho; the scientific publishing work draws on Distill's explanatory methods.
+Personal site and scientific notes, built with Next.js, React and trusted repository MDX. Jabir Hussain’s site draws on Distill's explanatory methods for scientific publishing.
 
 Agents: begin with [AGENTS.md](AGENTS.md) and the [scientific publishing handoff](docs/scientific-publishing/README.md). They document editorial decisions, actual APIs, module continuity, parallel ownership and validation limits.
 
