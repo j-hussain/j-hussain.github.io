@@ -11,7 +11,7 @@ An expensive simulator, a small dataset and a known physical law offer different
 
 These notes follow that question from local sensitivity and regression to learned representations and latent-variable inference.
 
-The assumed background is multivariable calculus, matrix algebra (including eigenvectors and positive matrices), and basic probability densities, expectations and covariance. Gaussian conditioning and Bayesian regression are developed where needed. [ES98A Week 1](/notes/es98a/week1) provides a geometric introduction to the linear algebra.
+Students use a range of statistical and machine learning techniques to train models that combine data-driven and mechanistic approaches. They assess whether the resulting predictions are useful.
 
 ## Sensitivity and probabilistic regression
 

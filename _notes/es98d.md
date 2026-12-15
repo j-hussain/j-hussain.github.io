@@ -10,7 +10,7 @@ type: module
 
 A simulation begins with one microscopic state. Statistical physics asks how that state can teach us about an ensemble: which configurations matter, how to explore them, and how accurately a finite calculation predicts an observable. These notes develop that question from thermal equilibrium to free-energy reconstruction.
 
-The course is arranged by mathematical dependency. Read the nine chapters in order for the continuous argument; their named sections also serve as references. Assumed background is multivariable calculus, Newtonian mechanics, elementary probability and linear algebra.
+The module introduces the theory behind particle- and agent-based simulations. Students gain practical experience applying these methods in selected areas.
 
 1. [Equilibrium is a probability measure](/notes/es98d/equilibrium): Heat-bath counting, Boltzmann weights, phase space and the NVE, NVT and NPT ensembles.
 2. [Choosing the microscopic model](/notes/es98d/interaction-models): Pair potentials, charge response, many-body bonding, magnetism and long-range interactions.

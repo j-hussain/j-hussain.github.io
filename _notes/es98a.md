@@ -10,7 +10,7 @@ type: module
 
 Two measurements can disagree with the same physical law. How should we fit a model, decide which features of the data it can recover, and express what remains uncertain? ES98A develops these questions from the geometry of least squares to probability distributions over unknown functions.
 
-The ten weeks form a continuous argument: coordinates become function expansions, squared lengths become variances, and projection becomes conditioning. Read chronologically to follow those connections; each chapter also has named sections, worked derivations and animated explanations for reference. The starting background is basic vectors, algebra and calculus. Probability and function-space methods are introduced as they become necessary.
+Students use statistical models to quantify uncertainty from computer simulations, limited knowledge and inherent variability in scientific problems. They formulate and solve high-dimensional Bayesian inverse problems and use mathematical models and data to make well-calibrated predictions about physical systems.
 
 ## Models, geometry and probability
 
